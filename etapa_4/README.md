@@ -102,15 +102,47 @@ A avaliação também contempla a estabilidade da alimentação durante as venda
 Foram desenvolvidos os modelos CAD de uma caixa para acomodar a placa de circuito impresso e de um suporte para o celular utilizado como interface homem-máquina (IHM). As peças foram projetadas considerando o espaço disponível no gabinete e o acesso aos componentes para manutenção e uso.
 
 A caixa foi projetada para acomodar e fixar a placa eletrônica desenvolvida na etapa anterior, contribuindo para a organização dos componentes e reduzindo a exposição a contatos acidentais. Após a modelagem, foi realizada a confecção da caixa para instalação no gabinete da máquina.
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="355" height="300" alt="Captura de tela 2026-12-09 142240" src="https://github.com/user-attachments/assets/2103dc1b-377f-4d5b-a9a5-edf39a703b3a" />
+    </td>
+    <td align="center">
+     <img width="355" height="300" alt="image" src="https://github.com/user-attachments/assets/f62c2766-7638-48e4-a5eb-6a43996156ff" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <em>Figura 7 — CAD da caixa.</em>
+    </td>
+    <td align="center">
+      <em>Figura 8 — Caixa implementada.</em>
+</p></em>
+    </td>
+  </tr>
+</table>
 
 O suporte do celular foi projetado para manter o aparelho posicionado durante a utilização da interface de compra, permitindo que o usuário visualize as informações e selecione os produtos na tela. Seu formato considera as dimensões do aparelho e o posicionamento da IHM na estrutura da máquina.
 
-<p align="center">
-  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
-  <br>
-  <em>Figura 2 — Fluxograma de funcionamento.</em>
-</p>
-
+<table align="center">
+  <tr>
+    <td align="center">
+     <img width="300" height="350" alt="Captura de tela 2026-12-09 142317" src="https://github.com/user-attachments/assets/9859f564-6bbb-4334-9dca-1c3ec95834f6" />
+    </td>
+    <td align="center">
+      <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/7d734e1f-b9e2-4b8b-9dbd-b8a521f8563a" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <em>Figura 7 — CAD do suporte da IHM.</em>
+    </td>
+    <td align="center">
+      <em>Figura 8 — Suporte da IHM implementado.</em>
+</p></em>
+    </td>
+  </tr>
+</table>
 
 ## Conclusão
 
