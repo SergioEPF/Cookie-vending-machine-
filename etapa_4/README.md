@@ -8,17 +8,35 @@ Os testes de vendas consecutivas têm como objetivo avaliar o comportamento da m
 
 Também é avaliado o retorno do sistema à condição de espera após a conclusão de cada pedido, permitindo que uma nova compra seja iniciada. Conforme implementado na etapa anterior, a liberação de novos pedidos depende da conclusão da entrega e da sincronização dos registros com o servidor.
 
-**Resultados obtidos:** [Informar quantas vendas foram realizadas em sequência e se houve interrupções ou necessidade de intervenção.]
+<p align="center">
+  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
+  <br>
+  <em>Figura 2 — Fluxograma de funcionamento.</em>
+</p>
 
 ## 2. Confiabilidade do dispensador e monitoramento de falhas
 
-A avaliação do dispensador considera o funcionamento dos seis compartimentos, observando o alinhamento das espirais, o posicionamento das embalagens e a movimentação dos cookies até a saída. O objetivo é verificar se o mecanismo libera a quantidade solicitada e identificar situações em que os produtos possam ficar presos ou ser liberados de forma incorreta.
+Na etapa 3, foram identificadas falhas na detecção da queda dos cookies nos compartimentos centrais. Para investigar a causa, foi colocado um LED no lugar do emissor fotoelétrico, permitindo visualizar como a luz se espalhava no interior da máquina.
 
-Durante os testes, são observadas possíveis falhas no acionamento dos motores, travamentos das embalagens e diferenças entre a entrega física do produto e a confirmação registrada pelo sensor infravermelho.
+Durante essa análise, observou-se que a luz refletia na estrutura e nas molas, em vez de ficar concentrada na direção do receptor. A Figura 1 apresenta a dispersão da luz sem o tubo, evidenciando as reflexões no interior da máquina. Esse comportamento ajudou a explicar as falhas de detecção, pois a passagem dos cookies nem sempre interrompia suficientemente o sinal recebido.
 
-Na etapa 3, foram identificadas falhas na detecção da queda dos cookies nos compartimentos centrais. Por esse motivo, a avaliação final também contempla a resposta dos sensores nesses compartimentos, verificando o efeito dos ajustes realizados.
+Para corrigir o problema, foi confeccionado um tubo por impressão 3D, posicionado junto ao emissor para limitar a dispersão da luz e direcionar o feixe ao receptor. A Figura 2 apresenta o tubo com o LED posicionado, enquanto a Figura 3 mostra o foco da luz após a implementação do tubo. Com esse ajuste, foi possível centralizar o feixe na direção do receptor e reduzir as reflexões no interior da máquina.
 
-**Ajustes e resultados:** [Descrever os ajustes efetivamente realizados e informar se as falhas de detecção e os travamentos foram resolvidos ou permanecem como limitações.]
+Também foi ajustada a frequência de operação do sinal transmitido, adequando-a à frequência de recepção do sensor. Após esses ajustes e a instalação do tubo, os testes demonstraram a detecção da passagem dos cookies nos compartimentos centrais, corrigindo a falha observada na etapa anterior.
+
+| Dispersão da luz sem o tubo | Tubo com o LED posicionado | Foco da luz após a instalação do tubo |
+| :---: | :---: | :---: |
+|<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02" /> | <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" /> | <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" />
+|
+| Figura 1 - Dispersão da luz sem o tubo. | Figura 2 - Tubo impresso em 3D com o LED posicionado. | Figura 3 - Foco da luz após a instalação do tubo. |
+
+Também foram realizados ajustes no passo de algumas molas, isto é, na distância entre suas espiras, conforme os resultados dos testes de dispensação. Esses ajustes tiveram como objetivo padronizar o espaçamento e o comprimento das molas, deixando todas com o mesmo tamanho e proporcionando maior uniformidade no posicionamento e na liberação dos cookies.
+
+<p align="center">
+  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
+  <br>
+  <em>Figura 2 — Fluxograma de funcionamento.</em>
+</p>
 
 ## 3. Verificação do estoque mínimo e aviso de produto acabando
 
@@ -28,6 +46,12 @@ Para essa avaliação, são considerados pedidos que reduzem o estoque até o li
 
 **Resultados obtidos:** [Informar o limite mínimo definido, onde o aviso é exibido e o comportamento observado nos testes.]
 
+<p align="center">
+  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
+  <br>
+  <em>Figura 2 — Fluxograma de funcionamento.</em>
+</p>
+
 ## 4. Testes de liberação de um e de múltiplos cookies
 
 Os testes de entrega individual verificam se um pedido de uma unidade resulta na liberação de apenas um cookie, com a confirmação da passagem pelo sensor e a baixa correspondente no estoque.
@@ -35,6 +59,12 @@ Os testes de entrega individual verificam se um pedido de uma unidade resulta na
 Para os pedidos de múltiplas unidades, a avaliação considera compras de dois e três cookies, conforme o limite definido no sistema. São contemplados pedidos de um mesmo sabor e combinações de sabores de diferentes compartimentos, verificando a sequência de acionamento dos motores e a confirmação individual das entregas.
 
 **Resultados obtidos:** [Registrar se as quantidades entregues corresponderam aos pedidos e se o estoque e o histórico foram atualizados corretamente.]
+
+<p align="center">
+  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
+  <br>
+  <em>Figura 2 — Fluxograma de funcionamento.</em>
+</p>
 
 ## 5. Definição da fonte de alimentação
 
@@ -51,6 +81,12 @@ Foram desenvolvidos os modelos CAD de uma caixa para acomodar a placa de circuit
 A caixa foi projetada para acomodar e fixar a placa eletrônica desenvolvida na etapa anterior, contribuindo para a organização dos componentes e reduzindo a exposição a contatos acidentais. Após a modelagem, foi realizada a confecção da caixa para instalação no gabinete da máquina.
 
 O suporte do celular foi projetado para manter o aparelho posicionado durante a utilização da interface de compra, permitindo que o usuário visualize as informações e selecione os produtos na tela. Seu formato considera as dimensões do aparelho e o posicionamento da IHM na estrutura da máquina.
+
+<p align="center">
+  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
+  <br>
+  <em>Figura 2 — Fluxograma de funcionamento.</em>
+</p>
 
 
 ## Conclusão
