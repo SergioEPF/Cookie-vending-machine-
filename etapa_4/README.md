@@ -81,21 +81,41 @@ Os testes de entrega individual verificam se um pedido de uma unidade resulta na
 
 Para os pedidos de múltiplas unidades, a avaliação considera compras de dois e três cookies, conforme o limite definido no sistema. São contemplados pedidos de um mesmo sabor e combinações de sabores de diferentes compartimentos, verificando a sequência de acionamento dos motores e a confirmação individual das entregas.
 
-**Resultados obtidos:** [Registrar se as quantidades entregues corresponderam aos pedidos e se o estoque e o histórico foram atualizados corretamente.]
-
-<p align="center">
-  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
-  <br>
-  <em>Figura 2 — Fluxograma de funcionamento.</em>
-</p>
+<table>
+  <!-- Linha das imagens -->
+  <tr>
+    <td align="center" width="33%">
+      <img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/8646e0b7-5152-4899-9d4a-32c2fbb12520" />
+    </td>
+    <td align="center" width="33%">
+           width="350" alt="Vista posterior da estrutura">
+    </td>
+    <td align="center" width="33%">
+           width="350" alt="Máquina de corte">
+  </tr>
+  <!-- Linha das legendas -->
+  <tr>
+    <td align="center">
+      <em>Figura 1 -</em>
+    </td>
+    <td align="center">
+      <em>Figura 2 -</em>
+    </td>
+    <td align="center">
+      <em>Figura 3 -</em>
+    </td>
+  </tr>
+</table>
 
 ## 5. Definição da fonte de alimentação
 
-A definição da fonte de alimentação considera as necessidades dos motores, da placa eletrônica e dos demais componentes alimentados pelo sistema. A escolha deve atender à tensão de operação e fornecer corrente suficiente durante o acionamento do mecanismo.
+Para a alimentação da máquina, será utilizada uma fonte chaveada do tipo colmeia, com saída de 12 V, corrente nominal de 10 A e proteção contra curto-circuito. A fonte será responsável por fornecer energia aos circuitos que operam em 12 V, enquanto os componentes que utilizam outras tensões dependerão da adequação da alimentação.
 
-A avaliação também contempla a estabilidade da alimentação durante as vendas, observando possíveis reinicializações do ESP32 ou alterações no funcionamento dos sensores e motores.
-
-**Fonte utilizada e verificação:** [Informar modelo, tensão de saída, corrente nominal e resultado do teste com a máquina em funcionamento.]
+<p align="center">
+  <img width="412" height="279" alt="image" src="https://github.com/user-attachments/assets/713fb377-fbce-4e8a-b0d7-7b5bc809821f" />
+  <br>
+  <em>Figura 2 — Fonte colmeia 12V</em>
+</p>
 
 ## 6. Desenvolvimento dos suportes da placa eletrônica, da IHM e do Receptor
 
