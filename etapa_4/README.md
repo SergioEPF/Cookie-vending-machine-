@@ -49,12 +49,6 @@ Também foi ajustada a frequência de operação do sinal transmitido, adequando
 
 Também foram realizados ajustes no passo de algumas molas, isto é, na distância entre suas espiras, conforme os resultados dos testes de dispensação. Esses ajustes tiveram como objetivo padronizar o espaçamento e o comprimento das molas, deixando todas com o mesmo tamanho e proporcionando maior uniformidade no posicionamento e na liberação dos cookies.
 
-<p align="center">
-  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
-  <br>
-  <em>Figura 2 — Fluxograma de funcionamento.</em>
-</p>
-
 ## 3. Verificação do estoque mínimo e aviso de produto acabando
 
 A verificação do controle de estoque contempla a atualização da quantidade disponível em cada compartimento após a confirmação da entrega. Também é avaliada a indicação de estoque baixo, permitindo identificar a necessidade de reposição antes que os produtos se esgotem.
@@ -163,6 +157,7 @@ Também foi confeccionado um suporte para fixar o receptor à caixa da máquina,
 <table align="center">
   <tr>
     <td align="center">
+      <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/8ceb1e3d-f13e-40fe-bd69-b5c9613dba97" />
     </td>
     <td align="center">
       <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/74ebceb0-2449-4ef8-8246-a83238d07c34" />
