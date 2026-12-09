@@ -8,12 +8,6 @@ Os testes de vendas consecutivas têm como objetivo avaliar o comportamento da m
 
 Também é avaliado o retorno do sistema à condição de espera após a conclusão de cada pedido, permitindo que uma nova compra seja iniciada. Conforme implementado na etapa anterior, a liberação de novos pedidos depende da conclusão da entrega e da sincronização dos registros com o servidor.
 
-<p align="center">
-  <img width="300" height="500" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/1781f7c5-0e7b-4030-a75d-fe9271dd0d97" />
-  <br>
-  <em>Figura 2 — Fluxograma de funcionamento.</em>
-</p>
-
 ## 2. Confiabilidade do dispensador e monitoramento de falhas
 
 Na etapa 3, foram identificadas falhas na detecção da queda dos cookies nos compartimentos centrais. Para investigar a causa, foi colocado um LED no lugar do emissor fotoelétrico, permitindo visualizar como a luz se espalhava no interior da máquina.
