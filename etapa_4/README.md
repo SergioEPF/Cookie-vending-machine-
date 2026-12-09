@@ -44,13 +44,14 @@ A avaliação também contempla a estabilidade da alimentação durante as venda
 
 **Fonte utilizada e verificação:** [Informar modelo, tensão de saída, corrente nominal e resultado do teste com a máquina em funcionamento.]
 
-## 6. Confecção do case para a placa de circuito impresso
+## 6. Desenvolvimento dos suportes da placa eletrônica e da IHM
 
-Foi confeccionado um case para acomodar a placa de circuito impresso desenvolvida na etapa anterior. A peça tem como objetivo organizar a instalação da eletrônica no gabinete e reduzir a exposição da placa a contatos acidentais.
+Foram desenvolvidos os modelos CAD de uma caixa para acomodar a placa de circuito impresso e de um suporte para o celular utilizado como interface homem-máquina (IHM). As peças foram projetadas considerando o espaço disponível no gabinete e o acesso aos componentes para manutenção e uso.
 
-O case complementa a montagem física da máquina, reunindo a placa em um alojamento próprio e facilitando a organização do conjunto eletrônico.
+A caixa foi projetada para acomodar e fixar a placa eletrônica desenvolvida na etapa anterior, contribuindo para a organização dos componentes e reduzindo a exposição a contatos acidentais. Após a modelagem, foi realizada a confecção da caixa para instalação no gabinete da máquina.
 
-**Detalhes da construção:** [Acrescentar o material utilizado, o processo de fabricação e a forma de fixação do case e da placa. Inserir fotografias da peça e de sua instalação.]
+O suporte do celular foi projetado para manter o aparelho posicionado durante a utilização da interface de compra, permitindo que o usuário visualize as informações e selecione os produtos na tela. Seu formato considera as dimensões do aparelho e o posicionamento da IHM na estrutura da máquina.
+
 
 ## Conclusão
 
