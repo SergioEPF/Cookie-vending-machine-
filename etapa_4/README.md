@@ -97,7 +97,7 @@ A avaliação também contempla a estabilidade da alimentação durante as venda
 
 **Fonte utilizada e verificação:** [Informar modelo, tensão de saída, corrente nominal e resultado do teste com a máquina em funcionamento.]
 
-## 6. Desenvolvimento dos suportes da placa eletrônica e da IHM
+## 6. Desenvolvimento dos suportes da placa eletrônica, da IHM e do Receptor
 
 Foram desenvolvidos os modelos CAD de uma caixa para acomodar a placa de circuito impresso e de um suporte para o celular utilizado como interface homem-máquina (IHM). As peças foram projetadas considerando o espaço disponível no gabinete e o acesso aos componentes para manutenção e uso.
 
@@ -139,6 +139,27 @@ O suporte do celular foi projetado para manter o aparelho posicionado durante a 
     </td>
     <td align="center">
       <em>Figura 8 — Suporte da IHM implementado.</em>
+</p></em>
+    </td>
+  </tr>
+</table>
+
+Também foi confeccionado um suporte para fixar o receptor à caixa da máquina, mantendo-o alinhado com o emissor. Essa fixação contribuiu para preservar o posicionamento do receptor e evitar deslocamentos que pudessem comprometer a detecção da passagem dos cookies.
+
+<table align="center">
+  <tr>
+    <td align="center">
+    </td>
+    <td align="center">
+      <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/74ebceb0-2449-4ef8-8246-a83238d07c34" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <em>Figura 7 — CAD do suporte do receptor.</em>
+    </td>
+    <td align="center">
+      <em>Figura 8 — Suporte do receptor implementado.</em>
 </p></em>
     </td>
   </tr>
