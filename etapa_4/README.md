@@ -24,11 +24,34 @@ Para corrigir o problema, foi confeccionado um tubo por impressão 3D, posiciona
 
 Também foi ajustada a frequência de operação do sinal transmitido, adequando-a à frequência de recepção do sensor. Após esses ajustes e a instalação do tubo, os testes demonstraram a detecção da passagem dos cookies nos compartimentos centrais, corrigindo a falha observada na etapa anterior.
 
-| Dispersão da luz sem o tubo | Tubo com o LED posicionado | Foco da luz após a instalação do tubo |
-| :---: | :---: | :---: |
-|<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02" /> | <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" /> | <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" />
-|
-| Figura 1 - Dispersão da luz sem o tubo. | Figura 2 - Tubo impresso em 3D com o LED posicionado. | Figura 3 - Foco da luz após a instalação do tubo. |
+<table>
+  <!-- Linha das imagens -->
+  <tr>
+    <td align="center" width="33%">
+    <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02"
+           width="350" alt="Vista frontal da estrutura">
+    </td>
+    <td align="center" width="33%">
+      <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" 
+           width="350" alt="Vista posterior da estrutura">
+    </td>
+    <td align="center" width="33%">
+     <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" 
+           width="350" alt="Máquina de corte">
+  </tr>
+  <!-- Linha das legendas -->
+  <tr>
+    <td align="center">
+      <em>Figura 1 - Dispersão da luz sem o tubo.</em>
+    </td>
+    <td align="center">
+      <em>Figura 2 - Tubo implementado.</em>
+    </td>
+    <td align="center">
+      <em>Figura 3 - Dispersão da luz com o tubo.</em>
+    </td>
+  </tr>
+</table>
 
 Também foram realizados ajustes no passo de algumas molas, isto é, na distância entre suas espiras, conforme os resultados dos testes de dispensação. Esses ajustes tiveram como objetivo padronizar o espaçamento e o comprimento das molas, deixando todas com o mesmo tamanho e proporcionando maior uniformidade no posicionamento e na liberação dos cookies.
 
