@@ -28,15 +28,15 @@ Também foi ajustada a frequência de operação do sinal transmitido, adequando
   <!-- Linha das imagens -->
   <tr>
     <td align="center" width="33%">
-    <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02"
+    <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02"
            width="350" alt="Vista frontal da estrutura">
     </td>
     <td align="center" width="33%">
-      <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" 
+      <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" 
            width="350" alt="Vista posterior da estrutura">
     </td>
     <td align="center" width="33%">
-     <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" 
+     <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" 
            width="350" alt="Máquina de corte">
   </tr>
   <!-- Linha das legendas -->
