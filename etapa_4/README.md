@@ -19,33 +19,30 @@ Para corrigir o problema, foi confeccionado um tubo por impressão 3D, posiciona
 Também foi ajustada a frequência de operação do sinal transmitido, adequando-a à frequência de recepção do sensor. Após esses ajustes e a instalação do tubo, os testes demonstraram a detecção da passagem dos cookies nos compartimentos centrais, corrigindo a falha observada na etapa anterior.
 
 <table>
-  <!-- Linha das imagens -->
   <tr>
-    <td align="center" width="33%">
-    <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c68187f1-19db-4ea6-bffa-8ac0e55b7c02"
-           width="350" alt="Vista frontal da estrutura">
+    <td align="center">
+      <img src="./TESTE%201.gif" width="300">
     </td>
-    <td align="center" width="33%">
-      <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/b3c8448b-806b-4da4-ba14-389939612268" 
-           width="350" alt="Vista posterior da estrutura">
+    <td align="center">
+      <img src="./TESTE%202.gif" width="300">
     </td>
-    <td align="center" width="33%">
-     <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/d56223f5-6fa9-4428-a9fe-37df9ae20c17" 
-           width="350" alt="Máquina de corte">
+    <td align="center">
+      <img src="./TESTE%203.gif" width="300">
+    </td>
   </tr>
-  <!-- Linha das legendas -->
   <tr>
     <td align="center">
-      <em>Figura 1 - Dispersão da luz sem o tubo.</em>
+      <i>Figura 1 — Teste 1.</i>
     </td>
     <td align="center">
-      <em>Figura 2 - Tubo implementado.</em>
+      <i>Figura 2 — Teste 2.</i>
     </td>
     <td align="center">
-      <em>Figura 3 - Dispersão da luz com o tubo.</em>
+      <i>Figura 3 — Teste 3.</i>
     </td>
   </tr>
 </table>
+
 
 Também foram realizados ajustes no passo de algumas molas, isto é, na distância entre suas espiras, conforme os resultados dos testes de dispensação. Esses ajustes tiveram como objetivo padronizar o espaçamento e o comprimento das molas, deixando todas com o mesmo tamanho e proporcionando maior uniformidade no posicionamento e na liberação dos cookies.
 
