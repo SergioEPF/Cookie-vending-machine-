@@ -210,12 +210,12 @@ A interface homem-máquina permite que o usuário visualize os sabores disponív
 
 Os sabores sem unidades disponíveis são identificados como esgotados na interface de compra.
 
-A Figura 15 apresenta a tela de login utilizada na versão final da máquina.
+A Figura 15 apresenta a tela de seleção dos cookies utilizada na versão final da máquina.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0fd0b358-4ce4-439c-b40c-8b181d81867c" width="300">
+  <img src="https://github.com/user-attachments/assets/1d04b0a2-2ed1-4bcd-8037-bdf026787750" width="300">
   <br>
-  <em>Figura 15 — Tela de login da IHM.</em>
+  <em>Figura 15 — Tela de seleção dos cookies da IHM.</em>
 </p>
 
 ## 8. Produto final
