@@ -246,7 +246,6 @@ O desenvolvimento dos suportes e a definição da fonte de alimentação complem
 
 ## Referências
 
-## Referências
 
 ESPRESSIF SYSTEMS. **ESP32 Series: Technical Documentation.** Disponível em: https://www.espressif.com/en/products/socs/esp32/documentation. Acesso em: 13 dez. 2026.
 
