@@ -21,14 +21,12 @@ Também foi ajustada a frequência de operação do sinal transmitido, adequando
 <table>
   <tr>
     <td align="center">
-      <img src="./TESTE%201.gif" width="300">
+      <img src="https://github.com/user-attachments/assets/6401d416-c2e9-4337-957b-c1fbf3f88541" width="300">
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/dda4f72f-bf13-4252-9fb6-19b689990627" width="300">
     </td>
     <td align="center">
-      <img src="./TESTE%202.gif" width="300">
-    </td>
-    <td align="center">
-      <img src="./TESTE%203.gif" width="300">
-    </td>
+      <img src="https://github.com/user-attachments/assets/6b4510ab-d518-4694-87e0-9ace52c062bf" width="300">
   </tr>
   <tr>
     <td align="center">
@@ -43,7 +41,6 @@ Também foi ajustada a frequência de operação do sinal transmitido, adequando
   </tr>
 </table>
 
-
 Também foram realizados ajustes no passo de algumas molas, isto é, na distância entre suas espiras, conforme os resultados dos testes de dispensação. Esses ajustes tiveram como objetivo padronizar o espaçamento e o comprimento das molas, deixando todas com o mesmo tamanho e proporcionando maior uniformidade no posicionamento e na liberação dos cookies.
 
 ## 3. Verificação do estoque mínimo e aviso de produto acabando
@@ -51,6 +48,9 @@ Também foram realizados ajustes no passo de algumas molas, isto é, na distânc
 A verificação do controle de estoque contempla a atualização da quantidade disponível em cada compartimento após a confirmação da entrega. Também é avaliada a indicação de estoque baixo, permitindo identificar a necessidade de reposição antes que os produtos se esgotem.
 
 Para essa avaliação, são considerados pedidos que reduzem o estoque até o limite mínimo definido e situações em que o compartimento fica sem produtos. Nessas condições, verifica-se a apresentação do aviso e o bloqueio de pedidos com quantidades superiores às disponíveis.
+
+<img width="1609" height="691" alt="Estoque" src="https://github.com/user-attachments/assets/fafeeefd-b459-42ab-ad37-106f155bf0bc" />
+
 
 **Resultados obtidos:** [Informar o limite mínimo definido, onde o aviso é exibido e o comportamento observado nos testes.]
 
